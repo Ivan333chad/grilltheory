@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="GRILL THEORY — премиальная бургерная в Москве. Смэш-бургеры из мраморной говядины, бриошь собственной пекарни и соусы собственной лаборатории.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>GRILL THEORY — смэш-бургеры с характером</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/menu-data.js"></script>
+  <script defer src="js/core.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header" id="top">
+    <div class="site-header__inner container">
+      <a class="logo" href="#top">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <path d="M20.4 3.5c.9 5.8 6.9 8.5 6.9 15.1 0 6.6-4.1 11.9-9.4 11.9s-9.4-4.5-9.4-9.5c0-4.3 2.6-6.9 3.7-10.4 1.8 2.5 3.4 3.9 3.9 6.4 2-2.4 2.4-7.1 4.3-13.5Z" fill="currentColor"/>
+            <path d="M20 20.2c1.8 3.2 3.5 4.2 3.5 6.7 0 2.8-1.8 4.5-3.5 4.5s-3.5-1.7-3.5-4.5c0-2.5 1.7-3.5 3.5-6.7Z" fill="#10100f"/>
+          </svg>
+        </span>
+        <span class="logo__type">
+          <span class="logo__word">GRILL</span>
+          <span class="logo__word logo__word--accent">THEORY</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Основная навигация">
+        <a class="desktop-nav__link" href="#menu">Меню</a>
+        <a class="desktop-nav__link" href="#about">Философия</a>
+        <a class="desktop-nav__link" href="#combos">Комбо</a>
+        <a class="desktop-nav__link" href="#reviews">Отзывы</a>
+        <a class="desktop-nav__link" href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+74951284567">
+          <span class="header-phone__label">Бронирование</span>
+          <span class="header-phone__number">+7 495 128-45-67</span>
+        </a>
+        <button class="cart-button" type="button" data-open-cart aria-label="Открыть корзину">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6.5 8.5h11l-1 11h-9l-1-11Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M9 9V7a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <span class="cart-button__badge" data-cart-count>0</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu__glow" aria-hidden="true"></div>
+    <div class="mobile-menu__inner container">
+      <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+        <a href="#menu"><span>01</span>Меню</a>
+        <a href="#about"><span>02</span>Философия</a>
+        <a href="#combos"><span>03</span>Комбо</a>
+        <a href="#reviews"><span>04</span>Отзывы</a>
+        <a href="#contacts"><span>05</span>Контакты</a>
+      </nav>
+      <div class="mobile-menu__footer">
+        <div>
+          <p class="mobile-menu__label">Приходите</p>
+          <p>Москва, Большая Никитская, 12</p>
+          <p>Ежедневно 12:00 — 23:00</p>
+        </div>
+        <a class="mobile-menu__phone" href="tel:+74951284567">+7 495 128-45-67</a>
+        <div class="mobile-menu__socials">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://t.me/" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a href="https://vk.com/" target="_blank" rel="noopener noreferrer">VK</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__atmosphere" aria-hidden="true">
+        <span class="hero__glow"></span>
+        <span class="hero__mesh"></span>
+        <span class="hero__ghost">THEORY</span>
+        <span class="hero__ember hero__ember--1"></span>
+        <span class="hero__ember hero__ember--2"></span>
+        <span class="hero__ember hero__ember--3"></span>
+        <span class="hero__ember hero__ember--4"></span>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow hero__eyebrow" data-reveal>
+            <span class="eyebrow__dot"></span>
+            Москва · смэш-бургеры · с 2018
+          </p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="hero__line"><span>СМЭШ.</span></span>
+            <span class="hero__line"><span>СОК.</span></span>
+            <span class="hero__line hero__line--accent"><span>ОГОНЬ.</span></span>
+          </h1>
+          <p class="hero__lead" data-reveal>
+            Мраморная говядина, бриошь собственной пекарни и соусы, которые мы доводим до теории. Никаких компромиссов — только вкус, за которым хочется вернуться.
+          </p>
+          <div class="hero__actions" data-reveal>
+            <a class="btn btn--primary btn--magnetic" href="#menu">
+              <span>Смотреть меню</span>
+              <span class="btn__icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none"><path d="M4 10h11M10 5l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </a>
+            <a class="btn btn--ghost" href="#about">Наша философия</a>
+          </div>
+          <div class="hero__stats" data-reveal>
+            <div class="hero__stat">
+              <strong data-count="12">12</strong>
+              <span>авторских бургеров</span>
+            </div>
+            <div class="hero__stat">
+              <strong data-count="240" data-count-suffix="°">240°</strong>
+              <span>температура смэша</span>
+            </div>
+            <div class="hero__stat">
+              <strong data-count="4.9" data-count-decimals="1">4.9</strong>
+              <span>рейтинг гостей</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" data-reveal>
+          <div class="hero__sun" aria-hidden="true"></div>
+          <div class="hero__ring" aria-hidden="true"></div>
+          <div class="hero__arch">
+            <img class="hero__image" src="assets/images/hero-smoke.jpg" srcset="assets/images/responsive/hero-smoke-600.jpg 600w, assets/images/responsive/hero-smoke-900.jpg 900w, assets/images/hero-smoke.jpg 1200w" sizes="(max-width: 768px) 78vw, 440px" alt="Фирменный смэш-бургер GRILL THEORY с чеддером, томатом и маринованными огурцами" width="1200" height="1500" fetchpriority="high" decoding="async">
+            <span class="hero__shine" aria-hidden="true"></span>
+          </div>
+
+          <div class="hero__stamp" aria-hidden="true">
+            <svg viewBox="0 0 140 140">
+              <defs>
+                <path id="stamp-path" d="M70,70 m-51,0 a51,51 0 1,1 102,0 a51,51 0 1,1 -102,0"></path>
+              </defs>
+              <text>
+                <textPath href="#stamp-path" startOffset="0%">SMASHED DAILY · GRILL THEORY · 240°C · </textPath>
+              </text>
+              <path d="M70 43c.7 4.4 5.2 6.4 5.2 11.4 0 5-3.1 9-7.1 9s-7.1-3.4-7.1-7.2c0-3.2 2-5.2 2.8-7.8 1.4 1.9 2.6 2.9 3 4.8 1.5-1.8 1.8-5.4 3.2-10.2Z" fill="currentColor"/>
+            </svg>
+          </div>
+
+          <div class="hero__tag">
+            <span class="hero__tag-label">Хит меню</span>
+            <span class="hero__tag-name">Smoke Theory</span>
+            <span class="hero__tag-price">790 ₽</span>
+          </div>
+
+          <div class="hero__float">
+            <span class="hero__float-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3c1 4.2 4.5 6.2 4.5 10.2A4.5 4.5 0 0 1 12 18a4.5 4.5 0 0 1-4.5-4.8C7.5 10.9 9 9.5 9.5 7c1 1.6 1.8 2.4 2 3.8C12.7 9.4 12.2 6.4 12 3Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+            </span>
+            <span><strong>100%</strong> мраморная говядина</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Мраморная говядина</span><i></i>
+          <span>Смэш при 240°</span><i></i>
+          <span>Хлеб своей пекарни</span><i></i>
+          <span>Соусы собственной лаборатории</span><i></i>
+          <span>Мраморная говядина</span><i></i>
+          <span>Смэш при 240°</span><i></i>
+          <span>Хлеб своей пекарни</span><i></i>
+          <span>Соусы собственной лаборатории</span><i></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__copy">
+            <p class="eyebrow" data-reveal><span class="eyebrow__index">01</span> Меню</p>
+            <h2 class="section-title" id="menu-title" data-reveal>Выберите свою <span class="accent">теорию</span></h2>
+          </div>
+          <p class="section-lead" data-reveal>
+            Шесть характеров, один принцип: каждый слой должен иметь смысл. Соберите бургер под себя или доверьтесь шефу.
+          </p>
+        </div>
+
+        <div class="menu-toolbar" data-reveal>
+          <div class="menu-tabs" role="tablist" aria-label="Категории меню" data-menu-tabs></div>
+          <p class="menu-count"><span data-menu-count>6</span> позиций</p>
+        </div>
+
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+
+        <div class="menu-footnote" data-reveal>
+          <span class="menu-footnote__line"></span>
+          <p>Все бургеры готовим после заказа. Уровень прожарки котлеты — medium, как задумано шефом.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container about">
+        <div class="about__visual" data-reveal>
+          <div class="about__main-image">
+            <img src="assets/images/grill-cast-iron.jpg" srcset="assets/images/responsive/grill-cast-iron-600.jpg 600w, assets/images/responsive/grill-cast-iron-900.jpg 900w, assets/images/grill-cast-iron.jpg 1200w" sizes="(max-width: 900px) 44vw, 390px" alt="Котлеты с сыром на раскалённом чугуне" width="1200" height="1500" loading="lazy" decoding="async">
+            <span class="about__image-caption">240° · чугун · 90 секунд</span>
+          </div>
+          <div class="about__secondary-image">
+            <img src="assets/images/interior-grill.jpg" srcset="assets/images/responsive/interior-grill-600.jpg 600w, assets/images/interior-grill.jpg 1200w" sizes="(max-width: 900px) 40vw, 220px" alt="Тёплый деревянный интерьер гриль-бара GRILL THEORY" width="1200" height="1200" loading="lazy" decoding="async">
+          </div>
+          <div class="about__badge">
+            <span>EST.</span>
+            <strong>2018</strong>
+            <span>MOSCOW</span>
+          </div>
+          <div class="about__vertical">THEORY OF TASTE</div>
+        </div>
+
+        <div class="about__content">
+          <p class="eyebrow" data-reveal><span class="eyebrow__index">02</span> Философия</p>
+          <h2 class="section-title" id="about-title" data-reveal>Мы не готовим бургеры.<br><span class="accent">Мы доказываем теорию.</span></h2>
+          <p class="about__lead" data-reveal>
+            GRILL THEORY начался с вопроса: что будет, если отнестись к бургеру как к высокой кухне? Ответ — в каждом слое, каждом градусе и каждом грамме.
+          </p>
+          <p class="about__text" data-reveal>
+            Мы работаем с мраморной говядиной проверенных хозяйств, печём бриошь каждое утро и варим соусы в собственной лаборатории. Никаких замороженных котлет и готовых смесей. Только огонь, точность и уважение к продукту.
+          </p>
+
+          <div class="features" data-features></div>
+
+          <blockquote class="about__quote" data-reveal>
+            <p>«Хороший бургер — это не про размер. Это про баланс, который чувствуешь с первого укуса».</p>
+            <footer><span></span> Артём Лебедев, шеф-повар GRILL THEORY</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section combos-section" id="combos" aria-labelledby="combos-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__copy">
+            <p class="eyebrow" data-reveal><span class="eyebrow__index">03</span> Комбо</p>
+            <h2 class="section-title" id="combos-title" data-reveal>Больше, чем <span class="accent">бургер</span></h2>
+          </div>
+          <p class="section-lead" data-reveal>
+            Готовые сценарии вечера: бургер, картофель и напиток. Продумано до последней детали — и выгоднее, чем по отдельности.
+          </p>
+        </div>
+
+        <div class="combo-grid" data-combos></div>
+      </div>
+    </section>
+
+    <section class="section reviews-section" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="reviews-head">
+          <div class="section-head__copy">
+            <p class="eyebrow" data-reveal><span class="eyebrow__index">04</span> Гости</p>
+            <h2 class="section-title" id="reviews-title" data-reveal>О нас <span class="accent">говорят</span></h2>
+          </div>
+          <div class="rating-summary" data-reveal>
+            <div class="rating-summary__score">4.9</div>
+            <div>
+              <div class="stars" role="img" aria-label="Рейтинг 4.9 из 5">
+                <span></span><span></span><span></span><span></span><span class="stars__partial"></span>
+              </div>
+              <p>240+ отзывов на Яндекс Картах и в Telegram</p>
+            </div>
+          </div>
+          <div class="reviews-controls">
+            <button class="round-button" type="button" data-reviews-prev aria-label="Предыдущие отзывы">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M12.5 4.5 7 10l5.5 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="round-button" type="button" data-reviews-next aria-label="Следующие отзывы">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M7.5 4.5 13 10l-5.5 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="reviews-viewport" data-reviews-viewport>
+          <div class="reviews-track" data-reviews></div>
+        </div>
+        <div class="reviews-progress" aria-hidden="true"><span data-reviews-progress></span></div>
+      </div>
+    </section>
+
+    <section class="section contacts-section" id="contacts" aria-labelledby="contacts-title">
+      <div class="container contacts">
+        <div class="contacts__content">
+          <p class="eyebrow" data-reveal><span class="eyebrow__index">05</span> Контакты</p>
+          <h2 class="section-title" id="contacts-title" data-reveal>Приходите <span class="accent">на огонь</span></h2>
+          <p class="contacts__lead" data-reveal>Мы в двух минутах от Никитского бульвара. Заходите на обед, ужин или просто за хорошим бургером.</p>
+
+          <div class="contact-list" data-reveal>
+            <div class="contact-row">
+              <span class="contact-row__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.3 7-11a7 7 0 1 0-14 0c0 5.7 7 11 7 11Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <div><span class="contact-row__label">Адрес</span><p>Москва, Большая Никитская, 12</p><span class="contact-row__note">Никитский бульвар · 4 минуты от метро Арбатская</span></div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-row__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </span>
+              <div><span class="contact-row__label">Часы работы</span><p>Ежедневно 12:00 — 23:00</p><span class="contact-row__note">Кухня работает до 22:30</span></div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-row__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M5 4h4l1.5 4-2 1.5a12 12 0 0 0 5 5L15 12.5l4 1.5v4a1.5 1.5 0 0 1-1.7 1.5C10.4 18.7 5.3 13.6 4.5 6.7A1.5 1.5 0 0 1 6 5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div><span class="contact-row__label">Телефон</span><p><a href="tel:+74951284567">+7 (495) 128-45-67</a></p><span class="contact-row__note">Бронь столиков и заказы на вынос</span></div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-row__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="m4 6 8 6 8-6" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div><span class="contact-row__label">Почта</span><p><a href="mailto:hello@grilltheory.ru">hello@grilltheory.ru</a></p><span class="contact-row__note">Сотрудничество, мероприятия, пресса</span></div>
+            </div>
+          </div>
+
+          <div class="contacts__actions" data-reveal>
+            <a class="btn btn--primary" href="tel:+74951284567">Забронировать стол</a>
+            <a class="btn btn--ghost" href="https://yandex.ru/maps/?text=Москва%2C%20Большая%20Никитская%2C%2012" target="_blank" rel="noopener noreferrer">Построить маршрут</a>
+          </div>
+        </div>
+
+        <div class="map-card" data-reveal aria-label="Схема расположения GRILL THEORY">
+          <div class="map-card__grid" aria-hidden="true"></div>
+          <div class="map-card__river" aria-hidden="true"></div>
+          <div class="map-card__park" aria-hidden="true"></div>
+          <span class="map-card__street map-card__street--one" aria-hidden="true">БОЛЬШАЯ НИКИТСКАЯ</span>
+          <span class="map-card__street map-card__street--two" aria-hidden="true">НИКИТСКИЙ БУЛЬВАР</span>
+          <div class="map-card__pin">
+            <span class="map-card__pulse"></span>
+            <span class="map-card__dot"></span>
+          </div>
+          <div class="map-card__label">
+            <span class="map-card__label-kicker">GRILL THEORY</span>
+            <strong>Большая Никитская, 12</strong>
+            <span>Ежедневно 12:00 — 23:00</span>
+            <a href="https://yandex.ru/maps/?text=Москва%2C%20Большая%20Никитская%2C%2012" target="_blank" rel="noopener noreferrer">Открыть в Яндекс Картах <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="map-card__compass" aria-hidden="true">N</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="logo logo--footer" href="#top">
+            <span class="logo__mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none"><path d="M20.4 3.5c.9 5.8 6.9 8.5 6.9 15.1 0 6.6-4.1 11.9-9.4 11.9s-9.4-4.5-9.4-9.5c0-4.3 2.6-6.9 3.7-10.4 1.8 2.5 3.4 3.9 3.9 6.4 2-2.4 2.4-7.1 4.3-13.5Z" fill="currentColor"/><path d="M20 20.2c1.8 3.2 3.5 4.2 3.5 6.7 0 2.8-1.8 4.5-3.5 4.5s-3.5-1.7-3.5-4.5c0-2.5 1.7-3.5 3.5-6.7Z" fill="#10100f"/></svg>
+            </span>
+            <span class="logo__type"><span class="logo__word">GRILL</span><span class="logo__word logo__word--accent">THEORY</span></span>
+          </a>
+          <p>Смэш-бургеры с характером.<br>Москва, с 2018 года.</p>
+          <div class="site-footer__socials">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="IG — GRILL THEORY в Instagram">IG</a>
+            <a href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="TG — GRILL THEORY в Telegram">TG</a>
+            <a href="https://vk.com/" target="_blank" rel="noopener noreferrer" aria-label="VK — GRILL THEORY во ВКонтакте">VK</a>
+          </div>
+        </div>
+
+        <div class="site-footer__nav">
+          <div>
+            <p class="site-footer__label">Навигация</p>
+            <a href="#menu">Меню</a>
+            <a href="#about">Философия</a>
+            <a href="#combos">Комбо</a>
+            <a href="#reviews">Отзывы</a>
+          </div>
+          <div>
+            <p class="site-footer__label">Гостям</p>
+            <a href="tel:+74951284567">Забронировать стол</a>
+            <a href="mailto:hello@grilltheory.ru">Связаться с нами</a>
+            <a href="#contacts">Как добраться</a>
+            <a href="https://yandex.ru/maps/?text=Москва%2C%20Большая%20Никитская%2C%2012" target="_blank" rel="noopener noreferrer">Яндекс Карты</a>
+          </div>
+          <div>
+            <p class="site-footer__label">Контакты</p>
+            <a href="tel:+74951284567">+7 (495) 128-45-67</a>
+            <a href="mailto:hello@grilltheory.ru">hello@grilltheory.ru</a>
+            <p class="site-footer__address">Большая Никитская, 12<br>Ежедневно 12:00 — 23:00</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-footer__wordmark" aria-hidden="true">GRILL THEORY</div>
+
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> GRILL THEORY. Все права защищены.</p>
+        <p>Сделано с огнём · Москва · <a class="site-footer__credit" href="credits.html">Фото блюд</a></p>
+        <a class="site-footer__up" href="#top" aria-label="Наверх">
+          <svg viewBox="0 0 20 20" fill="none"><path d="M10 16V4M5 9l5-5 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="dish-modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-dish></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="dish-title">
+      <button class="modal__close" type="button" data-close-dish aria-label="Закрыть карточку блюда">
+        <svg viewBox="0 0 20 20" fill="none"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+
+      <div class="dish-modal">
+        <div class="dish-modal__media">
+          <img id="dish-image" src="assets/images/responsive/burger-classic-300.jpg" alt="" width="1200" height="900" decoding="async">
+          <div class="dish-modal__media-top">
+            <span class="dish-badge" id="dish-badge"></span>
+            <span class="dish-category" id="dish-category"></span>
+          </div>
+          <div class="dish-modal__media-bottom">
+            <span id="dish-weight"></span>
+            <span id="dish-calories"></span>
+          </div>
+        </div>
+
+        <div class="dish-modal__body" id="dish-modal-body">
+          <p class="eyebrow dish-modal__eyebrow">Конструктор вкуса</p>
+          <h2 id="dish-title"></h2>
+          <p class="dish-modal__description" id="dish-description"></p>
+
+          <section class="dish-modal__section" id="base-section">
+            <div class="section-label">
+              <h3>Базовый состав</h3>
+              <span id="base-hint">Уберите лишнее</span>
+            </div>
+            <div class="ingredient-list" id="base-ingredients"></div>
+          </section>
+
+          <section class="dish-modal__section" id="extras-section">
+            <div class="section-label">
+              <h3>Добавить по вкусу</h3>
+              <span id="extras-hint">Цена за порцию</span>
+            </div>
+            <div class="ingredient-list" id="extra-ingredients"></div>
+          </section>
+
+          <section class="dish-modal__section">
+            <div class="section-label">
+              <h3>Ваш состав</h3>
+              <span>Обновляется мгновенно</span>
+            </div>
+            <div class="composition-preview" id="composition-preview"></div>
+          </section>
+        </div>
+      </div>
+
+      <footer class="modal__footer">
+        <div class="dish-total">
+          <span class="dish-total__label">Итого</span>
+          <strong id="dish-price" aria-live="polite">0 ₽</strong>
+          <span class="price-delta" id="price-delta" aria-live="polite"></span>
+        </div>
+        <button class="btn btn--primary" type="button" id="add-dish">
+          <span class="btn__text">Добавить в корзину</span>
+          <span class="btn__icon" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none"><path d="M4 10h11M10 5l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </button>
+      </footer>
+    </div>
+  </div>
+
+  <div class="cart-drawer" id="cart-drawer" aria-hidden="true">
+    <div class="cart-drawer__backdrop" data-close-cart></div>
+    <aside class="cart-drawer__panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <header class="cart-drawer__header">
+        <div>
+          <p class="eyebrow">Ваш заказ</p>
+          <h2 id="cart-title">Корзина <span data-cart-count-label>0</span></h2>
+        </div>
+        <button class="round-button" type="button" data-close-cart aria-label="Закрыть корзину">
+          <svg viewBox="0 0 20 20" fill="none"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+      </header>
+
+      <div class="cart-drawer__body">
+        <div class="cart-empty" id="cart-empty">
+          <span class="cart-empty__icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none"><path d="M18 23h28l-2.5 27h-23L18 23Z" stroke="currentColor" stroke-width="2"/><path d="M25 24v-5a7 7 0 0 1 14 0v5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M27 36h10M27 43h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </span>
+          <h3>Пока пусто</h3>
+          <p>Самое время исправить это. Начните с Theory Classic — с него всё началось.</p>
+          <button class="btn btn--primary" type="button" data-go-menu>Перейти в меню</button>
+        </div>
+        <div class="cart-lines" id="cart-lines"></div>
+      </div>
+
+      <footer class="cart-drawer__footer" id="cart-footer">
+        <div class="cart-total">
+          <span>Итого</span>
+          <strong id="cart-total">0 ₽</strong>
+        </div>
+        <p class="cart-note">Оформление через WhatsApp. Оператор подтвердит состав и время.</p>
+        <a class="btn btn--primary cart-checkout" id="cart-checkout" href="#" target="_blank" rel="noopener noreferrer">
+          <span class="btn__text">Оформить заказ</span>
+          <span class="btn__icon" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none"><path d="M4 10h11M10 5l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+        <button class="cart-clear" type="button" id="cart-clear">Очистить корзину</button>
+      </footer>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <span class="toast__icon" aria-hidden="true">
+      <svg viewBox="0 0 20 20" fill="none"><path d="m4.5 10.5 3.5 3.5 7.5-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </span>
+    <span class="toast__message" id="toast-message"></span>
+  </div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GRILL THEORY — responsive QA</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: #10100f;
+      color: #f5f2ed;
+      font: 14px/1.5 Consolas, "Courier New", monospace;
+    }
+    h1 { margin: 0 0 6px; font-size: 18px; }
+    p { margin: 0 0 16px; color: #a7a29b; }
+    #status { margin-bottom: 16px; color: #ff7442; font-weight: 700; }
+    #stage { position: absolute; left: -20000px; top: 0; }
+    #stage shot { display: block; }
+    table { border-collapse: collapse; width: 100%; font-size: 12px; }
+    th, td { padding: 6px 8px; border-bottom: 1px solid #2a2826; text-align: left; vertical-align: top; }
+    th { color: #a7a29b; font-weight: 600; position: sticky; top: 0; background: #10100f; }
+    .pass { color: #9ab96f; }
+    .fail { color: #ff7442; font-weight: 700; }
+    .warn { color: #e6b35c; }
+    #preview { display: none; margin: 0 auto; border: 0; box-shadow: 0 30px 80px rgba(0,0,0,.6); background: #10100f; }
+    #preview.is-on { display: block; }
+  </style>
+</head>
+<body>
+  <h1>GRILL THEORY / responsive QA</h1>
+  <p>Автоматическая проверка 14 разрешений: переполнение, обрезание текста, сетка, модалка, корзина, touch-зоны.</p>
+  <div id="status">idle</div>
+  <div id="stage"></div>
+  <iframe id="preview" title="Responsive preview"></iframe>
+  <div id="results"></div>
+
+  <script>
+    window.__RESPONSIVE_RESULTS__ = null;
+    window.__RESPONSIVE_STATUS__ = 'idle';
+  </script>
+  <script src="responsive.js"></script>
+</body>
+</html>

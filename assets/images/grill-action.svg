@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Смэш-котлеты на раскалённой плите">
+  <title>Смэш-котлеты на раскалённой плите</title>
+  <defs>
+  <radialGradient id="bg" cx="50%" cy="42%" r="74%">
+    <stop offset="0" stop-color="#32251c"/>
+    <stop offset="0.42" stop-color="#1b1511"/>
+    <stop offset="0.78" stop-color="#100d0b"/>
+    <stop offset="1" stop-color="#080706"/>
+  </radialGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#ff6a2a" stop-opacity="0.42"/>
+    <stop offset="0.55" stop-color="#c53e12" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="vignette" cx="50%" cy="44%" r="72%">
+    <stop offset="0.52" stop-color="#000000" stop-opacity="0"/>
+    <stop offset="0.82" stop-color="#000000" stop-opacity="0.34"/>
+    <stop offset="1" stop-color="#000000" stop-opacity="0.82"/>
+  </radialGradient>
+  <radialGradient id="sun" cx="50%" cy="48%" r="52%">
+    <stop offset="0" stop-color="#ff7a32" stop-opacity="0.55"/>
+    <stop offset="0.55" stop-color="#c84613" stop-opacity="0.28"/>
+    <stop offset="1" stop-color="#7d2609" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="bunTop" x1="0.15" y1="0" x2="0.75" y2="1">
+    <stop offset="0" stop-color="#efb765"/>
+    <stop offset="0.28" stop-color="#d68d3b"/>
+    <stop offset="0.62" stop-color="#b3631d"/>
+    <stop offset="0.86" stop-color="#89400f"/>
+    <stop offset="1" stop-color="#692c08"/>
+  </linearGradient>
+  <linearGradient id="bunBottom" x1="0" y1="0" x2="0.2" y2="1">
+    <stop offset="0" stop-color="#b96a20"/>
+    <stop offset="0.45" stop-color="#914b13"/>
+    <stop offset="1" stop-color="#5e2808"/>
+  </linearGradient>
+  <linearGradient id="patty" x1="0.1" y1="0" x2="0.5" y2="1">
+    <stop offset="0" stop-color="#713a24"/>
+    <stop offset="0.35" stop-color="#4d2417"/>
+    <stop offset="0.75" stop-color="#2d120b"/>
+    <stop offset="1" stop-color="#1d0a06"/>
+  </linearGradient>
+  <linearGradient id="pattyChar" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#9a5a35"/>
+    <stop offset="1" stop-color="#4b2113"/>
+  </linearGradient>
+  <linearGradient id="cheese" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0" stop-color="#ffd05c"/>
+    <stop offset="0.4" stop-color="#f5ad25"/>
+    <stop offset="0.78" stop-color="#d97f0d"/>
+    <stop offset="1" stop-color="#b45f05"/>
+  </linearGradient>
+  <linearGradient id="cheesePale" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0" stop-color="#fff0b8"/>
+    <stop offset="0.5" stop-color="#f2cf72"/>
+    <stop offset="1" stop-color="#c89832"/>
+  </linearGradient>
+  <linearGradient id="cheesePepper" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0" stop-color="#ffd27a"/>
+    <stop offset="0.45" stop-color="#f39a35"/>
+    <stop offset="1" stop-color="#c45012"/>
+  </linearGradient>
+  <linearGradient id="crispy" x1="0" y1="0" x2="0.25" y2="1">
+    <stop offset="0" stop-color="#f6c36d"/>
+    <stop offset="0.45" stop-color="#d98c35"/>
+    <stop offset="0.8" stop-color="#a85a18"/>
+    <stop offset="1" stop-color="#7e3b0d"/>
+  </linearGradient>
+  <linearGradient id="veggie" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0" stop-color="#7e3b36"/>
+    <stop offset="0.4" stop-color="#54231f"/>
+    <stop offset="0.78" stop-color="#371310"/>
+    <stop offset="1" stop-color="#210a08"/>
+  </linearGradient>
+  <linearGradient id="bacon" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#e58a5e"/>
+    <stop offset="0.35" stop-color="#b6472b"/>
+    <stop offset="0.72" stop-color="#7d2418"/>
+    <stop offset="1" stop-color="#4b100b"/>
+  </linearGradient>
+  <linearGradient id="tomato" x1="0" y1="0" x2="0.2" y2="1">
+    <stop offset="0" stop-color="#ee7058"/>
+    <stop offset="0.4" stop-color="#cb3f2d"/>
+    <stop offset="1" stop-color="#8f1d15"/>
+  </linearGradient>
+  <linearGradient id="lettuce" x1="0" y1="0" x2="0.2" y2="1">
+    <stop offset="0" stop-color="#9cc35c"/>
+    <stop offset="0.4" stop-color="#6d9f3a"/>
+    <stop offset="1" stop-color="#3d6420"/>
+  </linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0.4" y2="1">
+    <stop offset="0" stop-color="#3c3a37"/>
+    <stop offset="0.35" stop-color="#201e1c"/>
+    <stop offset="0.7" stop-color="#141312"/>
+    <stop offset="1" stop-color="#090909"/>
+  </linearGradient>
+  <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#6e4a2c"/>
+    <stop offset="0.5" stop-color="#c89a68"/>
+    <stop offset="1" stop-color="#5d3b22"/>
+  </linearGradient>
+  <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="28"/>
+  </filter>
+  <filter id="softSmall" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="9"/>
+  </filter>
+  <filter id="steam" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="16"/>
+  </filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="11" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.08"/></feComponentTransfer>
+  </filter>
+  <filter id="bunBump" x="-15%" y="-15%" width="130%" height="130%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.03 0.05" numOctaves="4" seed="9" result="noise"/>
+    <feDiffuseLighting in="noise" lighting-color="#ffd8a0" surfaceScale="2.4" result="light">
+      <feDistantLight azimuth="235" elevation="58"/>
+    </feDiffuseLighting>
+    <feComposite in="light" in2="SourceGraphic" operator="in" result="lightIn"/>
+    <feBlend in="SourceGraphic" in2="lightIn" mode="soft-light"/>
+  </filter>
+  <filter id="pattyBump" x="-15%" y="-15%" width="130%" height="130%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.06 0.11" numOctaves="4" seed="23" result="noise"/>
+    <feDiffuseLighting in="noise" lighting-color="#ffae78" surfaceScale="3.6" result="light">
+      <feDistantLight azimuth="225" elevation="44"/>
+    </feDiffuseLighting>
+    <feComposite in="light" in2="SourceGraphic" operator="in" result="lightIn"/>
+    <feBlend in="SourceGraphic" in2="lightIn" mode="soft-light"/>
+  </filter>
+  <filter id="rough" x="-15%" y="-15%" width="130%" height="130%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="5" result="noise"/>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="softShade" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="7"/>
+  </filter>
+  <filter id="foodGrade" x="-10%" y="-10%" width="120%" height="120%">
+    <feColorMatrix type="saturate" values="0.82"/>
+    <feComponentTransfer>
+      <feFuncR type="linear" slope="0.94" intercept="0.02"/>
+      <feFuncG type="linear" slope="0.91" intercept="0.015"/>
+      <feFuncB type="linear" slope="0.86" intercept="0.01"/>
+    </feComponentTransfer>
+  </filter>
+  <pattern id="halftone" width="6" height="6" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="0.9" fill="#000000" opacity="0.55"/>
+  </pattern>
+</defs>
+  <rect width="1200" height="1500" fill="#0a0908"/>
+  <rect x="0" y="0" width="1200" height="1500" fill="url(#bg)"/>
+  <ellipse cx="600" cy="720" rx="620" ry="480" fill="url(#glow)"/>
+  <g opacity="0.5">
+    <path d="M0 420 L1200 300" stroke="#3a2a1f" stroke-width="2"/>
+    <path d="M0 560 L1200 430" stroke="#3a2a1f" stroke-width="2"/>
+    <path d="M180 0 L80 760" stroke="#2a1e17" stroke-width="2"/>
+    <path d="M1020 0 L1120 700" stroke="#2a1e17" stroke-width="2"/>
+  </g>
+  <path d='M180 920 C150 -70.2 168 -156 190 -112.32 C210 -174.72 232 -74.88 214 920 Z' fill='#ff6a22' opacity='0.55'/><path d='M290 920 C260 -73.8 278 -164 300 -118.08 C320 -183.68 342 -78.72 324 920 Z' fill='#ff6a22' opacity='0.4'/><path d='M400 920 C370 -58.95 388 -131 410 -94.32 C430 -146.72 452 -62.88 434 920 Z' fill='#ff6a22' opacity='0.26'/><path d='M510 920 C480 -101.7 498 -226 520 -162.72 C540 -253.12 562 -108.48 544 920 Z' fill='#ff6a22' opacity='0.21'/><path d='M620 920 C590 -63.45 608 -141 630 -101.52 C650 -157.92 672 -67.68 654 920 Z' fill='#ff6a22' opacity='0.24'/><path d='M730 920 C700 -110.25 718 -245 740 -176.4 C760 -274.4 782 -117.6 764 920 Z' fill='#ff6a22' opacity='0.33'/><path d='M840 920 C810 -96.3 828 -214 850 -154.08 C870 -239.68 892 -102.72 874 920 Z' fill='#ff6a22' opacity='0.2'/><path d='M950 920 C920 -95.4 938 -212 960 -152.64 C980 -237.44 1002 -101.76 984 920 Z' fill='#ff6a22' opacity='0.6'/><path d='M1060 920 C1030 -64.8 1048 -144 1070 -103.68 C1090 -161.28 1112 -69.12 1094 920 Z' fill='#ff6a22' opacity='0.48'/>
+  <g filter="url(#steam)" opacity="0.5">
+    <path d="M360 750 C300 620 410 540 350 420 C300 320 390 260 350 150" fill="none" stroke="#f0cdb0" stroke-width="30" opacity="0.16"/>
+    <path d="M760 700 C700 590 810 500 750 390 C700 300 790 230 760 120" fill="none" stroke="#f0cdb0" stroke-width="24" opacity="0.12"/>
+  </g>
+  <g>
+    <path d="M40 900 L1160 820 L1200 1260 L0 1320 Z" fill="#171310"/>
+    <path d="M60 860 L1140 785 L1180 1180 L20 1230 Z" fill="url(#metal)"/>
+    <path d="M60 860 L1140 785 L1148 820 L68 900 Z" fill="#5a554e" opacity="0.55"/>
+    <path d="M120 920 L1080 850" stroke="#ff7a35" stroke-width="2" opacity="0.2"/>
+    <path d="M150 1000 L1050 935" stroke="#6b655e" stroke-width="2" opacity="0.3"/>
+  </g>
+  <g transform="translate(300 850) rotate(-4)">
+    <ellipse cx="160" cy="70" rx="170" ry="58" fill="#000" opacity="0.55" filter="url(#softSmall)"/>
+    <path d="M0 40 C40 -10 100 20 150 0 C210 -20 270 16 320 4 L330 60 C300 96 250 104 200 98 C150 92 110 106 60 98 C20 92 -8 68 0 40 Z" fill="url(#patty)"/>
+    <path d="M30 34 C90 54 150 12 210 34 C260 52 300 20 324 32" fill="none" stroke="#b87850" stroke-width="5" opacity="0.25"/>
+  </g>
+  <g transform="translate(650 800) rotate(5)">
+    <ellipse cx="160" cy="70" rx="175" ry="60" fill="#000" opacity="0.55" filter="url(#softSmall)"/>
+    <path d="M0 40 C40 -10 100 20 150 0 C210 -20 270 16 320 4 L330 60 C300 96 250 104 200 98 C150 92 110 106 60 98 C20 92 -8 68 0 40 Z" fill="url(#patty)"/>
+    <path d="M30 34 C90 54 150 12 210 34 C260 52 300 20 324 32" fill="none" stroke="#b87850" stroke-width="5" opacity="0.25"/>
+    <path d="M120 20 L180 60 M200 8 L260 48" stroke="#1b0905" stroke-width="6" opacity="0.45" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(760 830)">
+    <path d="M0 0 L210 24 L196 82 L-14 58 Z" fill="#2a2825"/>
+    <path d="M0 0 L210 24 L204 42 L-6 18 Z" fill="#7c766d" opacity="0.5"/>
+    <path d="M196 46 L470 -40 L486 -2 L212 88 Z" fill="#1a1917"/>
+    <path d="M196 46 L470 -40 L476 -24 L204 62 Z" fill="#4d4943" opacity="0.45"/>
+    <rect x="470" y="-58" width="120" height="46" rx="20" fill="#2a2724" transform="rotate(-17 470 -58)"/>
+  </g>
+  <g opacity="0.8">
+    <ellipse cx="980" cy="980" rx="90" ry="30" fill="#000" opacity="0.5"/>
+    <path d="M900 930 C910 890 1050 890 1060 930 L1040 990 L920 990 Z" fill="#b96d2b"/>
+    <path d="M912 928 C930 900 1032 900 1048 928" fill="none" stroke="#f4c47a" stroke-width="6"/>
+  </g>
+  <circle cx='210' cy='567' r='4' fill='#ffb066' opacity='0.33'/><circle cx='697' cy='913' r='4' fill='#ffb066' opacity='0.31'/><circle cx='848' cy='666' r='4' fill='#ffb066' opacity='0.23'/><circle cx='173' cy='930' r='5' fill='#ffb066' opacity='0.28'/><circle cx='556' cy='968' r='3' fill='#ffb066' opacity='0.22'/><circle cx='227' cy='942' r='4' fill='#ffb066' opacity='0.59'/><circle cx='422' cy='559' r='5' fill='#ffb066' opacity='0.5'/><circle cx='765' cy='652' r='2' fill='#ffb066' opacity='0.63'/><circle cx='454' cy='849' r='4' fill='#ffb066' opacity='0.59'/><circle cx='517' cy='544' r='2' fill='#ffb066' opacity='0.43'/><circle cx='816' cy='937' r='3' fill='#ffb066' opacity='0.38'/><circle cx='507' cy='598' r='2' fill='#ffb066' opacity='0.64'/><circle cx='580' cy='727' r='4' fill='#ffb066' opacity='0.5'/><circle cx='692' cy='611' r='4' fill='#ffb066' opacity='0.22'/><circle cx='515' cy='851' r='2' fill='#ffb066' opacity='0.43'/><circle cx='206' cy='975' r='4' fill='#ffb066' opacity='0.41'/><circle cx='299' cy='835' r='5' fill='#ffb066' opacity='0.31'/><circle cx='338' cy='948' r='5' fill='#ffb066' opacity='0.37'/><circle cx='866' cy='851' r='3' fill='#ffb066' opacity='0.24'/><circle cx='661' cy='622' r='3' fill='#ffb066' opacity='0.23'/><circle cx='1022' cy='899' r='2' fill='#ffb066' opacity='0.28'/><circle cx='779' cy='725' r='3' fill='#ffb066' opacity='0.24'/><circle cx='306' cy='778' r='3' fill='#ffb066' opacity='0.5'/><circle cx='994' cy='805' r='4' fill='#ffb066' opacity='0.53'/><circle cx='391' cy='900' r='3' fill='#ffb066' opacity='0.51'/><circle cx='435' cy='871' r='5' fill='#ffb066' opacity='0.43'/><circle cx='657' cy='588' r='5' fill='#ffb066' opacity='0.6'/><circle cx='838' cy='700' r='4' fill='#ffb066' opacity='0.26'/><circle cx='351' cy='934' r='4' fill='#ffb066' opacity='0.27'/><circle cx='830' cy='705' r='5' fill='#ffb066' opacity='0.52'/>
+  <rect width="1200" height="1500" fill="url(#vignette)"/>
+  <rect width="1200" height="1500" filter="url(#grain)" opacity="0.65"/>
+</svg>
